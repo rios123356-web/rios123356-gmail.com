@@ -20,10 +20,8 @@ mono_crash.*
 
 # Build results
 [Dd]ebug/
-*.rsuser[Dd]ebugPublic/
+[Dd]ebugPublic/
 [Rr]elease/
-
-
 [Rr]eleases/
 
 [Dd]ebug/x64/
